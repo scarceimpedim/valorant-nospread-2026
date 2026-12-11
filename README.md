@@ -54,3 +54,4 @@ A: Yes — rifles, SMGs, and pistols all affected.
 ---
 
 *Use for educational and research purposes only.*
+ 
